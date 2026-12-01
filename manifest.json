@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "packVersion": "0.9.52",
+  "packVersion": "0.9.53",
   "minecraft": "1.21.1",
   "neoforge": "21.1.234",
   "java": "java-runtime-delta",
@@ -11,10 +11,10 @@
   },
   "mods": [
     {
-      "file": "rikudocraft-0.9.52.jar",
-      "url": "https://raw.githubusercontent.com/Bichentee/rikudocraft-files/main/mods/rikudocraft-0.9.52.jar",
-      "sha1": "4f87e7ef7428b13fb68cd9e1840990af610ab69c",
-      "size": 43295501
+      "file": "rikudocraft-0.9.53.jar",
+      "url": "https://raw.githubusercontent.com/Bichentee/rikudocraft-files/main/mods/rikudocraft-0.9.53.jar",
+      "sha1": "87c6c24505233a638164d5fb5a0cd595acd21a19",
+      "size": 43552715
     },
     {
       "file": "cloth-config-15.0.140-neoforge.jar",
